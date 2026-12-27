@@ -14,7 +14,7 @@ export async function generateMetadata({
     openGraph: {
       title: "Notes filtered by: " + filter + " | NoteHub",
       description: "Browse notes filtered by " + filter + ".",
-      url: "https://08-zustand.vercel.app/notes/filter/" + slug.join("/"),
+      url: "https://08-zustand-7kn5.vercel.app/notes/filter/" + slug.join("/"),
       images: [
         { url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg" },
       ],
