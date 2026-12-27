@@ -1,4 +1,5 @@
 'use client';
+import css from './Pagination.module.css';
 
 export default function Pagination({ page, totalPages, onPageChange }: { page: number; totalPages: number; onPageChange: (p: number) => void }) {
   if (totalPages <= 1) return null;

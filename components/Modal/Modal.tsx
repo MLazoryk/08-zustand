@@ -1,10 +1,11 @@
 'use client';
+import css from './Modal.module.css';
 
 export default function Modal({ children, onClose }: { children: React.ReactNode; onClose: () => void }) {
   return (
     <div className={css.backdrop} onClick={onClose}>
       <div className={css.modal} onClick={(e) => e.stopPropagation()}>
-        <button className={css.close} onClick={onClose}>×</button>
+        <button className={css.close} onClick={onClose}>x</button>
         {children}
       </div>
     </div>
